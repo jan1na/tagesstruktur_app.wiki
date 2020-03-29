@@ -13,9 +13,13 @@ Funktionen:
 ### Bis jetzt
 * Fähigkeiten und mögliche Aktivitäten festhalten
 * Menü zum Auswählen der verschiedenen Nutztungen der App
+* interne Datenbank zum Speichern von Terminen und Bildern, passend zu den Terminen
+* Darstellung der Erfoge des Tages (Termin + Bild)
 
 ### Technische umsetzung bis jetzt
 * Speicherung der Aktivitäten und Fähigkeiten auf dem Smartphone, solange die App installiert ist
 * Login ist nur ein prototyp, da kein Passwort überprüft oder ein Account gespeichert wird
-
+* Hinzufügen von Terminen/Aktivitäten und Bildern, welche direkt in die Datenbank geschrieben werden
+* Beim Speichern der Bilder wird nur Uri gespeichtert und nicht das Bild an sich, wodurch Speicherplatz gespart wird
+* Mit RecyclerView werden Tagesplan und Erfolge dargestellt
 
